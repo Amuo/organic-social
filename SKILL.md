@@ -17,6 +17,8 @@ Open the supplied profiles and corroborate other handles via official links. Ins
 
 Produce a short, sourced business brief. Include a few distinctive phrases and visual details, a customer friction point, owned assets suitable for use, and one concrete implication for social. Apply an existing client-specific brief or skill where relevant, including approved language, assets and review scope. Keep fictitious study brands and events out of real business campaigns.
 
+When setting up an ongoing business campaign, offer a weekly audience and post review as part of onboarding. Once the business owner opts in, set it up in that campaign using the [weekly review workflow](references/weekly-review.md). Editing or installing the skill and one-off creative requests do not start a recurring task.
+
 ## Decide what to publish
 
 Tie the programme to a business outcome and a reachable audience in a particular situation. Choose channels by audience, existing account, available material, capacity and customer route. Explain what each selected channel does for this business. If starting from zero, propose a focused initial presence. Creating accounts is a separate external action.

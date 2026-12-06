@@ -23,7 +23,7 @@ Start with the **business website** and links to **any existing social accounts*
 
 ## Weekly audience review
 
-Ask Codex to schedule a weekly review for your campaign. Give it access to the account’s insights or an aggregate export. Each week it checks what ran, tests last week’s assumption and updates the next draft when there’s enough evidence. The review keeps a dated record of what changed and why.
+When you set up an ongoing campaign, the skill offers a weekly review. If you opt in, Codex schedules it for that business in its campaign project or chat. You can connect account insights or supply an aggregate export. Each week it checks what ran, tests last week’s assumption and updates the next draft when there’s enough evidence. The review keeps a dated record of what changed and why.
 
 For example, a repair guide might earn saves while customers keep asking which photos the shop needs. The next post can show the two photos to send. The following review can check whether more enquiries arrive with both.
 
