@@ -1,0 +1,4 @@
+interface:
+  display_name: "Organic Social"
+  short_description: "Research, design and publish organic social posts"
+  default_prompt: "Use $organic-social to build and run an organic social campaign for my business."
