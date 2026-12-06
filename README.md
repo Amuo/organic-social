@@ -25,10 +25,10 @@ Start with the **business website** and links to **any existing social accounts*
 
 Three briefs called for three different decisions. In each one, the subject determines how the post reads.
 
-| A workshop invitation | A product demonstration | A quiet introduction |
+| A workshop invitation | A sunscreen label guide | A quiet introduction |
 | --- | --- | --- |
-| ![Workshop headline made into the canopy of a taped umbrella.](references/examples/b5bb7f9027869781b900.jpg) | ![A clip-on lamp lights the words One more page on an open book.](references/examples/cb994ac2dbe0c3e340b6.jpg) | ![Tansy looking out from a windowsill with her name set along the sill.](references/examples/5b34bb9e2f622e47ebbd.jpg) |
-| **Umbrella repair.** The lettering forms the canopy. A strip of tape marks the break. You can recognise the service before reading the logistics. | **Lateleaf.** The lamp illuminates the headline printed on the page. Reading the line lets you experience the product. | **Adopt Tansy.** The windowsill gives her name a place to sit. Her gaze stays central, and the quiet setting suits the home she needs. |
+| ![Workshop headline made into the canopy of a taped umbrella.](references/examples/b5bb7f9027869781b900.jpg) | ![A hand holds a purple sunscreen tube beside three yellow callouts for SPF, broad spectrum and water resistance.](references/examples/ca47e201c8ff903efc12.jpg) | ![Tansy looking out from a windowsill with her name set along the sill.](references/examples/5b34bb9e2f622e47ebbd.jpg) |
+| **Umbrella repair.** The lettering forms the canopy. A strip of tape marks the break. You can recognise the service before reading the logistics. | **Read beyond the number.** The purple tube overlaps the headline. Three yellow callouts lead the eye back to the packaging, keeping the product in focus as the reader learns what to check. | **Adopt Tansy.** The windowsill gives her name a place to sit. Her gaze stays central, and the quiet setting suits the home she needs. |
 
 The skill applies the same question to every post. **Which detail of this business gives the image, words and reading order a reason to belong together?** Before delivery, it checks the actual export, the legibility of each claim and the visual variety across the feed.
 
