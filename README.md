@@ -19,7 +19,15 @@ Start with the **business website** and links to **any existing social accounts*
 | Static production | Rendered feed posts, static Stories and ordered carousel slides. Each composition is developed around the specific subject and checked at phone size. |
 | Editorial package | Placement-specific captions, alt text, links or calls to action, and exact previews for review. |
 | Scheduling and publication | With account access and release authority, the skill schedules or publishes the selected version and verifies its remote ID, time or live link. Without a connected publisher, you still get the prepared campaign. |
-| Performance review | Available first-party insights are compared with the original objective to inform the next batch. |
+| Weekly optimisation | Review comparable post results and audience questions, update the campaign’s private audience notes and adjust the next drafts. Track whether the change worked the following week. |
+
+## Weekly audience review
+
+Ask Codex to schedule a weekly review for your campaign. Give it access to the account’s insights or an aggregate export. Each week it checks what ran, tests last week’s assumption and updates the next draft when there’s enough evidence. The review keeps a dated record of what changed and why.
+
+For example, a repair guide might earn saves while customers keep asking which photos the shop needs. The next post can show the two photos to send. The following review can check whether more enquiries arrive with both.
+
+[Read the weekly review workflow](references/weekly-review.md)
 
 ## The design standard
 

@@ -35,6 +35,6 @@ Present the actual phone-size previews alongside the caption, account/placement,
 
 For a publish or scheduling request, follow [Release and measurement](references/release.md). Complete the authorized action through a connected publisher or the native account interface and verify it there. If account access or a required decision is missing, finish the publish-ready package and identify the specific remaining dependency. Keep the publication calendar and receipts in the business project.
 
-When insights are available, compare like placements and time windows. Bring the results back to the original audience hypothesis and propose one concrete change for the next batch. Record which version the owner preferred separately from what customers actually did.
+For audience learning, recurring optimisation or a weekly check-in, follow [Weekly campaign review](references/weekly-review.md). Use observed performance and recurring audience questions to update the private audience notes, adjust upcoming drafts and check the result at the next review. Keep creative preferences and measured audience behaviour distinct.
 
 When the owner reviews new work, preserve every positively identified version and its evidence. Record what they liked, any reservations, and whether the verdict covered one element, an entire post or a sequence. Add a separate design reading that identifies the visible choice and how it serves the reader. A group verdict applies to the group. Keep both alternatives when the owner likes both.
