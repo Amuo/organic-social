@@ -1,10 +1,10 @@
 # Organic Social
 
-[![Organic Social. An editorial toolkit for business social accounts. Two studies show stitching woven into an invitation and cassette tape spelling its headline.](assets/cover.png)](https://amuo.github.io/organic-social/)
+![Organic Social. Two studies use orange stitching and cassette tape to carry their headlines.](assets/cover.png)
 
 **A Codex skill for running a business’s organic social programme, from the first website link to the verified live post.** It researches the business, plans the channels, makes the actual static artwork, writes the captions and handles an authorised release through your connected publishing tools.
 
-**[Visit the showcase](https://amuo.github.io/organic-social/)** · **[Explore the 146 design references](https://amuo.github.io/organic-social/references/gallery.html)** · **[Read the research notes](RESEARCH.md)**
+[Install the skill](#install-and-use) · [Explore the design library](references/approved-work.md) · [Read the research notes](RESEARCH.md)
 
 ## What you bring
 
@@ -23,9 +23,12 @@ Start with the **business website** and links to **any existing social accounts*
 
 ## The design standard
 
-For the **visible mending workshop**, an open seam breaks the sentence where the denim has split. Orange stitches connect the two halves. Before the reader reaches the date, the garment has already explained the workshop.
+Three briefs called for three different decisions. In each one, the subject determines how the post reads.
 
-For **Lateleaf**, two versions use the line *One more page.* In one, the lamp’s arm curves around the words. In the other, the lamp illuminates the words printed on the book. Both work, and each gives a future designer a different decision to learn from. [Compare the two treatments](https://amuo.github.io/organic-social/#lateleaf)
+| A workshop invitation | A product demonstration | A quiet introduction |
+| --- | --- | --- |
+| ![Workshop headline made into the canopy of a taped umbrella.](references/examples/b5bb7f9027869781b900.jpg) | ![A clip-on lamp lights the words One more page on an open book.](references/examples/cb994ac2dbe0c3e340b6.jpg) | ![Tansy looking out from a windowsill with her name set along the sill.](references/examples/5b34bb9e2f622e47ebbd.jpg) |
+| **Umbrella repair.** The lettering forms the canopy. A strip of tape marks the break. You can recognise the service before reading the logistics. | **Lateleaf.** The lamp illuminates the headline printed on the page. Reading the line lets you experience the product. | **Adopt Tansy.** The windowsill gives her name a place to sit. Her gaze stays central, and the quiet setting suits the home she needs. |
 
 The skill applies the same question to every post. **Which detail of this business gives the image, words and reading order a reason to belong together?** Before delivery, it checks the actual export, the legibility of each claim and the visual variety across the feed.
 
@@ -37,7 +40,7 @@ The project owner estimates **roughly 240–400 hours** of research, design, rev
 - **45 views** in one December review were matched to their corresponding exports, including earlier proofs and carousel sequences.
 - **825 review documents** were recorded in dated study folders on December 1–6. That count covers the broader design programme, including experiments outside the static library.
 
-Each reference pairs the reviewer’s feedback with a separate account of how the design works. You can search by a subject, a material or a decision such as *perspective*. [Research method and inventory](RESEARCH.md) · [Search the library](https://amuo.github.io/organic-social/references/gallery.html)
+Each reference pairs the reviewer’s feedback with a separate account of how the design works. You can search by a subject, a material or a decision such as *perspective*. [Research method and inventory](RESEARCH.md) · [Browse the illustrated references](references/approved-work.md)
 
 ## Install and use
 

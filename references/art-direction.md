@@ -8,7 +8,7 @@ Try the swap test. If another business could replace the name and photograph whi
 
 ## Learn from the full study
 
-Search the [annotated index](approved-work.md) for the job this post has to do. Open the linked pictures, including the second and third frames when a sequence earned the praise. The [gallery](gallery.html) puts the feedback beside each image. Each design reading explains a visible decision. Only the owner-feedback field is evidence of the owner’s preference.
+Search the [annotated index](approved-work.md) for the job this post has to do. Open the linked pictures, including the second and third frames when a sequence earned the praise. Each entry includes the reviewed artwork and feedback. Each design reading explains a visible decision. Only the owner-feedback field is evidence of the owner’s preference.
 
 Ask what the viewer sees first, what detail draws the eye next, and when they have enough information to act. Trace that route across the whole post. A striking hero and a tidy block of details can still feel disconnected. If the photograph, lettering and action each occupy their own slot, work out which real gesture, edge, line of sight, surface or sequence could connect them. Rebuild the concept if changing the business name and photo leaves the design intact.
 

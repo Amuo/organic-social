@@ -28,4 +28,4 @@ Early healthcare work established the value of photographic restraint, perspecti
 
 The library preserves positive feedback alongside reservations. A good story with weak lettering and a preferred detail from a rejected layout both teach something different from an approved whole post. Review notes describe creative judgement. Audience response is assessed separately through live account insights when available.
 
-[Browse the illustrated library](https://amuo.github.io/organic-social/references/gallery.html) · [Read the art-direction guide](references/art-direction.md)
+[Browse the illustrated library](references/approved-work.md) · [Read the art-direction guide](references/art-direction.md)
